@@ -1,0 +1,84 @@
+/* Container for all shop cards */
+.trending-cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  padding: 20px;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Individual shop card */
+.trending-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: #f5f5f5;
+  border: 2px solid #ddd;
+  border-radius: 12px;
+  width: 250px;
+  padding: 15px;
+  gap: 12px;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  font-family: 'Poppins', sans-serif;
+}
+
+.trending-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+/* Image styling */
+.trending-card img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+/* Product name */
+.trending-card h4 {
+  font-size: 16px;
+  font-weight: 600;
+  text-align: center;
+  color: #333;
+  margin: 0;
+}
+
+/* Price */
+.trending-card .price {
+  font-size: 15px;
+  font-weight: 500;
+  color: #2e7d32;
+}
+
+/* Discount */
+.trending-card .discount {
+  font-size: 14px;
+  color: #d32f2f;
+}
+
+/* Rating */
+.trending-card .rating {
+  font-size: 14px;
+  color: #ffa000;
+}
+
+
+.add-btn {
+  background-color: #61dafb;
+  color: #1e1e2f;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  width: 100%;
+}
+
+.add-btn:hover {
+  background-color: #1e90ff;
+  color: white;
+}
